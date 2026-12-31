@@ -1,0 +1,11 @@
+{
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://raw.githubusercontent.com/Joykumbhakar/oscellion-releases/music-studio/release/OscellionMusicStudio-v1.0.9-release.apk",
+  "releaseNotes": "v1.0.9: Replaced the bottom navigation bar with a clickable Profile Avatar (with verified badge) on the Library banner, added a Back button on the Account screen, and upgraded all 24 UI icons to the unified rounded vector icon pack.",
+  "mandatory": false,
+  "minSupportedVersionCode": 1,
+  "sha256": "972492b05371f5432815de3c6df31bfec9fe7331da6928ce2866c4cd02464135",
+  "sizeBytes": 3471730,
+  "publishedAt": "2026-12-31"
+}
