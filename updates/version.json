@@ -1,11 +1,12 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://raw.githubusercontent.com/Joykumbhakar/oscellion-releases/music-studio/release/OscellionMusicStudio-v1.0.11-release.apk",
-  "releaseNotes": "v1.0.11: Instant Lossy WebP cover compression & sized CDN loading, Welcome logo-zoom transition into Login (plus post-splash intro fix), unmasked avatar verified badge, larger Samsung Bold 'Upload Cover' heading, and redesigned animated Account screen.",
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://raw.githubusercontent.com/Joykumbhakar/oscellion-releases/music-studio/release/OscellionMusicStudio-v1.0.12-release.apk",
+  "releaseNotes": "v1.0.12: Added native In-App Google Auth Dialog (no browser/PWA exit) and integrated the animated Under Maintenance screen with live server availability retry.",
   "mandatory": false,
   "minSupportedVersionCode": 1,
-  "sha256": "b0b6c7ec35c21cf9456ec04a9e13c5733bb552c3715d193f8eb6f6c6ff26ce7d",
-  "sizeBytes": 3545810,
+  "maintenance": false,
+  "sha256": "c4aa3aeb7d8ea079ed630b7e7609749c986201fdce1f295d1248eda619b037f7",
+  "sizeBytes": 3553722,
   "publishedAt": "2026-12-31"
 }
