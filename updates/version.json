@@ -1,12 +1,12 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "apkUrl": "https://raw.githubusercontent.com/Joykumbhakar/oscellion-releases/music-studio/release/OscellionMusicStudio-v1.0.13-release.apk",
-  "releaseNotes": "v1.0.13: Fixes staff login & Google Sign-In Custom Tab fallback for promoted roles/custom @oscellion.com handles.",
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "apkUrl": "https://raw.githubusercontent.com/Joykumbhakar/oscellion-releases/music-studio/release/OscellionMusicStudio-v1.0.14-release.apk",
+  "releaseNotes": "v1.0.14: Fixes @username validation, native Google ID token backend fallback, Custom Tab OAuth state/redirect reliability, loader freeze on cancel, OAuth intent replay on rotation, R8 serialization rules, and large embedded artwork OOM guard.",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "maintenance": false,
-  "sha256": "63e3618541cd342818d921720245801e3b31f6d206d81b54292e7701a69609f6",
-  "sizeBytes": 3553902,
+  "sha256": "04a9de80349c63cecd9d14c98da35e6b0c8d075f8b5b2ca80197f48fe59cfed6",
+  "sizeBytes": 3554498,
   "publishedAt": "2027-01-01"
 }
