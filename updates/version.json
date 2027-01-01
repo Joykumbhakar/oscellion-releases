@@ -1,12 +1,12 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "apkUrl": "https://raw.githubusercontent.com/Joykumbhakar/oscellion-releases/music-studio/release/OscellionMusicStudio-v1.0.12-release.apk",
-  "releaseNotes": "v1.0.12: Added native In-App Google Auth Dialog (no browser/PWA exit) and integrated the animated Under Maintenance screen with live server availability retry.",
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "apkUrl": "https://raw.githubusercontent.com/Joykumbhakar/oscellion-releases/music-studio/release/OscellionMusicStudio-v1.0.13-release.apk",
+  "releaseNotes": "v1.0.13: Fixes staff login & Google Sign-In Custom Tab fallback for promoted roles/custom @oscellion.com handles.",
   "mandatory": false,
   "minSupportedVersionCode": 1,
   "maintenance": false,
-  "sha256": "c4aa3aeb7d8ea079ed630b7e7609749c986201fdce1f295d1248eda619b037f7",
-  "sizeBytes": 3553722,
-  "publishedAt": "2026-12-31"
+  "sha256": "63e3618541cd342818d921720245801e3b31f6d206d81b54292e7701a69609f6",
+  "sizeBytes": 3553902,
+  "publishedAt": "2027-01-01"
 }
